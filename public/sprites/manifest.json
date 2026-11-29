@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "description": "Đặt các file Sprite Sheet PNG tùy chỉnh vào thư mục public/sprites/ rồi khai báo đường dẫn tại đây để tự động ghi đè đồ họa Procedural mặc định.",
+  "sprites": {
+    "player_chinese": null,
+    "player_european": null,
+    "monsters": {},
+    "bosses": {},
+    "npcs": {}
+  },
+  "frameSize": {
+    "width": 64,
+    "height": 64
+  }
+}
